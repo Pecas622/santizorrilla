@@ -17,7 +17,7 @@
     <!-- Open Graph -->
     <meta property="og:title" content="Santiago Zorrilla — Desarrollador Web en Mendoza">
     <meta property="og:description"
-        content="Creo sitios web, sistemas de gestión y ecommerce a medida para empresas y emprendimientos de Mendoza. Resultados reales, trato directo.">
+        content="Creo sitios web, sistemas de gestión y ecommerce a medida para empresas y emprendimientos de Mendoza. Trato directo y proyectos en producción.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://santizorrilla.vercel.app/">
     <meta property="og:image" content="https://santizorrilla.vercel.app/og-image.jpg">
@@ -47,63 +47,11 @@
     }
     </script>
 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=Crimson+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-
-    <style>
-        .proj-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin-top: 14px;
-            padding: 8px 16px;
-            background: transparent;
-            border: 1px solid rgba(0, 212, 255, 0.4);
-            border-radius: 6px;
-            color: rgba(0, 212, 255, 0.9);
-            font-size: 13px;
-            font-family: inherit;
-            cursor: pointer;
-            text-decoration: none;
-            transition: background 0.2s, border-color 0.2s;
-            font-weight: 500;
-        }
-        .proj-cta:hover {
-            background: rgba(0, 212, 255, 0.08);
-            border-color: rgba(0, 212, 255, 0.7);
-        }
-        .proj-cta svg { width: 12px; height: 12px; }
-
-        .pricing-strip {
-            margin: 0 0 3rem;
-            padding: 1.5rem 2rem;
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 12px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-            align-items: center;
-            justify-content: space-between;
-        }
-        .pricing-strip p { margin: 0; font-size: 14px; color: rgba(255, 255, 255, 0.5); }
-        .pricing-items { display: flex; flex-wrap: wrap; gap: 1rem; }
-        .pricing-item { text-align: center; }
-        .pricing-item .pi-label { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
-        .pricing-item .pi-val { font-size: 15px; font-weight: 600; color: rgba(0, 212, 255, 0.85); }
-
-        .form-success {
-            display: none;
-            padding: 1rem 1.5rem;
-            background: rgba(0, 212, 255, 0.08);
-            border: 1px solid rgba(0, 212, 255, 0.3);
-            border-radius: 8px;
-            color: rgba(0, 212, 255, 0.9);
-            font-size: 14px;
-            text-align: center;
-            margin-top: 1rem;
-        }
-    </style>
+    <link rel="stylesheet" href="./portfolio.css">
 </head>
 
 <body>
@@ -112,61 +60,58 @@
 
     <!-- NAV -->
     <nav>
-        <div class="logo">
+        <a href="#hero" class="logo">
             <div class="logo-icon">SZ</div>
             Santiago Zorrilla
-        </div>
+        </a>
         <ul class="nav-links">
             <li><a href="#proyectos">Proyectos</a></li>
-            <li><a href="#skills">Skills</a></li>
+            <li><a href="#proceso">Cómo trabajo</a></li>
+            <li><a href="#stack">Stack</a></li>
             <li><a href="#contacto">Contacto</a></li>
-            <li><a href="https://www.instagram.com/novaflowstudio_/" target="_blank">Instagram</a></li>
         </ul>
-        <div class="nav-badge">
+        <a href="#contacto" class="nav-badge">
             <div class="pulse"></div>
             Disponible
-        </div>
+        </a>
     </nav>
 
     <!-- HERO -->
     <section id="hero">
         <div class="hero-inner">
             <div class="hero-left">
-                <div class="hero-overline">Desarrollador Web · Mendoza, Argentina</div>
-                <h1>SANTIAGO<span class="last">Zorrilla.</span></h1>
+                <div class="hero-overline">Desarrollador web · Mendoza, Argentina</div>
+                <h1>Santiago <span class="last">Zorrilla.</span></h1>
                 <p class="hero-sub">
-                    Transformo ideas en sitios web, sistemas y tiendas online que funcionan de verdad.
-                    Trabajo con empresas, clubes y emprendedores de Mendoza que necesitan
-                    soluciones digitales a medida — sin vueltas, con resultados.
+                    Hago sistemas de gestión, sitios y tiendas online para negocios de Mendoza.
+                    Cosas que se usan todos los días: cobrar, controlar stock, tomar pedidos, vender.
                 </p>
                 <div class="hero-btns">
-                    <a href="#contacto" class="btn btn-primary">
-                        Cotizar proyecto
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <path d="M5 12h14M12 5l7 7-7 7" />
-                        </svg>
+                    <a href="#proyectos" class="btn btn-primary">
+                        Ver proyectos
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                     </a>
-                    <a href="#proyectos" class="btn btn-ghost">Ver trabajos</a>
+                    <a href="#contacto" class="btn btn-ghost">Cotizar proyecto</a>
                 </div>
             </div>
 
             <div class="hero-card">
-                <p class="card-label">Overview</p>
+                <p class="card-label">En resumen</p>
                 <div class="stat-grid">
                     <div class="stat">
-                        <div class="stat-num">7+</div>
-                        <div class="stat-label">Proyectos entregados</div>
+                        <div class="stat-num">7</div>
+                        <div class="stat-label">Proyectos online para ver</div>
                     </div>
                     <div class="stat">
-                        <div class="stat-num">100%</div>
-                        <div class="stat-label">Clientes satisfechos</div>
+                        <div class="stat-num">&lt;24h</div>
+                        <div class="stat-label">Tiempo de respuesta</div>
                     </div>
                 </div>
                 <div class="services-mini">
+                    <div class="service-pill"><div class="service-pill-dot"></div>Sistemas de gestión</div>
                     <div class="service-pill"><div class="service-pill-dot"></div>Sitios web</div>
-                    <div class="service-pill"><div class="service-pill-dot"></div>Sistemas a medida</div>
-                    <div class="service-pill"><div class="service-pill-dot"></div>Ecommerce</div>
-                    <div class="service-pill"><div class="service-pill-dot"></div>Firebase & Backend</div>
+                    <div class="service-pill"><div class="service-pill-dot"></div>Tiendas online</div>
+                    <div class="service-pill"><div class="service-pill-dot"></div>Apps instalables</div>
                 </div>
             </div>
         </div>
@@ -176,384 +121,225 @@
     <section id="proyectos">
         <div class="sec-header">
             <p class="sec-tag">01 — Trabajos</p>
-            <h2 class="sec-title">Proyectos <span>recientes</span></h2>
+            <h2 class="sec-title">Proyectos <span>seleccionados</span></h2>
+            <p class="sec-intro">Todos están online: podés entrar y probarlos.</p>
         </div>
 
-        <!-- FILTROS -->
-        <div class="filters">
-            <button class="f-btn active" data-filter="todos">Todos</button>
-            <button class="f-btn" data-filter="empresa">Empresas</button>
-            <button class="f-btn" data-filter="sistema">Sistemas</button>
-            <button class="f-btn" data-filter="web">Sitios web</button>
-        </div>
+        <!-- DESTACADO -->
+        <article class="feat-card">
+            <a href="https://enlata2.vercel.app/" target="_blank" rel="noopener" class="feat-shot">
+                <img src="./img/enlata2.webp" alt="Pantalla de inicio de Enlata2" loading="lazy" width="1152" height="551">
+            </a>
+            <div class="feat-body">
+                <div class="proj-top">
+                    <span class="proj-badge">Producto propio · Sistema</span>
+                    <span class="proj-year">2026</span>
+                </div>
+                <h3 class="proj-title">Enlata2</h3>
+                <p class="proj-desc">
+                    Sistema para locales que venden iPhone. Resuelve los tres problemas que más
+                    plata le hacen perder a un local: la caja que no cierra, los canjes tasados a ojo
+                    y el stock que vive en una planilla.
+                </p>
+                <ul class="feat-list">
+                    <li><strong>Caja ciega:</strong> el cajero cuenta sin ver lo esperado y la diferencia aparece sola.</li>
+                    <li><strong>Canjes con reglas:</strong> tasa según la tabla del dueño y rechaza equipos con iCloud o IMEI bloqueado.</li>
+                    <li><strong>Stock por IMEI:</strong> historial de cada equipo, en dólares y en pesos, desde el celular.</li>
+                </ul>
+                <div class="proj-footer">
+                    <a href="https://enlata2.vercel.app/" target="_blank" rel="noopener" class="proj-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        Ver en vivo
+                    </a>
+                </div>
+            </div>
+        </article>
 
-        <!-- GRID -->
-        <div class="projects-grid" id="projects-grid">
+        <div class="projects-grid">
 
             <!-- REGATAS -->
-            <div class="proj-card" data-cat="sistema web">
-                <div class="proj-top">
-                    <span class="proj-badge">Club / Sistema</span>
-                    <span class="proj-year">2025</span>
-                </div>
-                <h3 class="proj-title">Regatas Futsal — Gestión Deportiva</h3>
-                <p class="proj-desc">
-                    Plataforma desarrollada para la gestión integral del futsal del Club Regatas.
-                    Control de jugadores, cuotas, asistencia y administración deportiva.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→
-                        Reemplazó planillas Excel por un sistema centralizado accesible desde cualquier dispositivo.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">Firebase</span>
-                    <span class="stack-tag">HTML</span>
-                    <span class="stack-tag">CSS</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/Pecas622/regatasfutsal.git" target="_blank" rel="noopener noreferrer" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://regatasfutsal.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Ver sitio
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero algo similar
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <article class="proj-card">
+                <a href="https://regatasfutsal.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/regatas.webp" alt="Sitio de Regatas Futsal" loading="lazy" width="1152" height="551">
                 </a>
-            </div>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Club · Sitio + gestión</span>
+                        <span class="proj-year">2025</span>
+                    </div>
+                    <h3 class="proj-title">Regatas Futsal</h3>
+                    <p class="proj-desc">
+                        Sitio del futsal del Club Regatas Mendoza: categorías, fixture, jugadores federados,
+                        pago de cuotas y tienda de indumentaria con carrito.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">JavaScript</span><span class="stack-tag">Firebase</span></div>
+                    <div class="proj-footer">
+                        <a href="https://regatasfutsal.vercel.app/" target="_blank" rel="noopener" class="proj-link">Ver en vivo →</a>
+                        <a href="https://github.com/Pecas622/regatasfutsal" target="_blank" rel="noopener" class="proj-link dim">GitHub</a>
+                    </div>
+                </div>
+            </article>
 
-            <!-- GRUPO Z -->
-            <div class="proj-card" data-cat="empresa sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema</span>
-                    <span class="proj-year">2024</span>
-                </div>
-                <h3 class="proj-title">Grupo Z — Desinfección</h3>
-                <p class="proj-desc">
-                    Sistema de gestión para empresa de desinfección.
-                    Administración de clientes, trabajos y servicios.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→
-                        Centralizó la operación de la empresa en un solo panel de control.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">HTML</span>
-                    <span class="stack-tag">CSS</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/TUUSUARIO/grupoz" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://grupoz.lovable.app/" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Demo
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero algo similar
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <!-- LA BRASERIA -->
+            <article class="proj-card">
+                <a href="https://la-braseria-beryl.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/braseria.webp" alt="Menú digital de La Brasería" loading="lazy" width="1152" height="551">
                 </a>
-            </div>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Gastronomía · Sistema</span>
+                        <span class="proj-year">2026</span>
+                    </div>
+                    <h3 class="proj-title">La Brasería</h3>
+                    <p class="proj-desc">
+                        Sistema para parrilla: menú digital por mesa, panel con el estado de cada mesa,
+                        platos que se activan o pausan al instante y caja para cerrar pedidos.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">React</span><span class="stack-tag">JavaScript</span></div>
+                    <div class="proj-footer">
+                        <a href="https://la-braseria-beryl.vercel.app/" target="_blank" rel="noopener" class="proj-link">Ver en vivo →</a>
+                        <a href="https://github.com/Pecas622/la-braseria" target="_blank" rel="noopener" class="proj-link dim">GitHub</a>
+                    </div>
+                </div>
+            </article>
 
-            <!-- DEMO SISTEMA DE NEGOCIO -->
-            <div class="proj-card" data-cat="empresa sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema</span>
-                    <span class="proj-year">2024</span>
-                </div>
-                <h3 class="proj-title">Demo Sistema de Negocio</h3>
-                <p class="proj-desc">
-                    Plataforma de administración empresarial con módulos de clientes,
-                    facturación, inventario, reportes y gestión completa del negocio.
-                    Diseñada con interfaz moderna y funcionalidades escalables.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→
-                        Adaptable a cualquier rubro: comercios, servicios, distribuidoras.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">HTML</span>
-                    <span class="stack-tag">CSS</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/Pecas622/sistemanegocio.git" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://sistemanegocio.vercel.app/" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Demo
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero algo similar
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <!-- PRESTA+ -->
+            <article class="proj-card">
+                <a href="https://cirilo.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/presta.webp" alt="Panel de Presta+" loading="lazy" width="720" height="500">
                 </a>
-            </div>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Finanzas · App instalable</span>
+                        <span class="proj-year">2026</span>
+                    </div>
+                    <h3 class="proj-title">Presta+</h3>
+                    <p class="proj-desc">
+                        App para prestamistas: qué cobrar hoy, quién está atrasado, vencimientos de la semana
+                        y cuánto capital hay en la calle. Se instala en el celular como una app.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">JavaScript</span><span class="stack-tag">PWA</span></div>
+                    <div class="proj-footer">
+                        <a href="https://cirilo.vercel.app/" target="_blank" rel="noopener" class="proj-link">Ver en vivo →</a>
+                        <a href="https://github.com/Pecas622/cirilo" target="_blank" rel="noopener" class="proj-link dim">GitHub</a>
+                    </div>
+                </div>
+            </article>
 
-            <!-- PRESTAMOS -->
-            <div class="proj-card" data-cat="sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema</span>
-                    <span class="proj-year">2024</span>
-                </div>
-                <h3 class="proj-title">Sistema de Cobros para Prestamistas</h3>
-                <p class="proj-desc">
-                    Plataforma para administración de préstamos, cuotas,
-                    intereses y seguimiento de pagos.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→ Elimina
-                        el seguimiento manual y automatiza el cálculo de intereses.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">HTML</span>
-                    <span class="stack-tag">CSS</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/Pecas622/cirilo.git" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://cirilo.vercel.app/" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Demo
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero algo similar
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <!-- NEXUS -->
+            <article class="proj-card">
+                <a href="https://sistemanegocio.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/nexus.webp" alt="Dashboard de Nexus ERP" loading="lazy" width="1106" height="551">
                 </a>
-            </div>
-
-            <!-- SISTEMA NEGOCIO v2 -->
-            <div class="proj-card" data-cat="empresa sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema Empresarial</span>
-                    <span class="proj-year">2025</span>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Comercio · Demo</span>
+                        <span class="proj-year">2025</span>
+                    </div>
+                    <h3 class="proj-title">Nexus ERP</h3>
+                    <p class="proj-desc">
+                        Panel de gestión para comercios: ventas y ganancia del día, ingresos contra egresos,
+                        ventas por categoría y alertas de stock crítico.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">JavaScript</span><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span></div>
+                    <div class="proj-footer">
+                        <a href="https://sistemanegocio.vercel.app/" target="_blank" rel="noopener" class="proj-link">Probar demo →</a>
+                        <a href="https://github.com/Pecas622/sistemanegocio" target="_blank" rel="noopener" class="proj-link dim">GitHub</a>
+                    </div>
                 </div>
-                <h3 class="proj-title">Sistema de Negocio</h3>
-                <p class="proj-desc">
-                    Plataforma de administración empresarial con módulos de clientes,
-                    facturación, inventario, reportes y gestión completa del negocio.
-                    Diseñada con interfaz moderna y funcionalidades escalables.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→ Versión
-                        enterprise con React + Firebase en tiempo real.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">React</span>
-                    <span class="stack-tag">Tailwind</span>
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">Firebase</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/Pecas622/sistema-negocio.git" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <span class="proj-link" style="opacity:0.4; cursor:default;">Próximamente</span>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero algo similar
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </div>
-
-            <!-- LA BRASERÍA -->
-            <div class="proj-card" data-cat="web sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema Restaurant</span>
-                    <span class="proj-year">2026</span>
-                </div>
-                <h3 class="proj-title">La Brasería</h3>
-                <p class="proj-desc">
-                    Sistema gastronómico completo para restaurante con menú digital interactivo,
-                    panel administrativo y sistema de caja para gestión de pedidos.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(168,85,247,0.8);">
-                        → Experiencia moderna y responsive enfocada en negocios gastronómicos.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">React</span>
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">CSS</span>
-                    <span class="stack-tag">Responsive</span>
-                    <span class="stack-tag">Vercel</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://la-braseria-beryl.vercel.app/" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Ver sitio
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero un sistema para mi negocio
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </div>
-
-  <!-- aloisio -->
-            <div class="proj-card" data-cat="web sistema">
-                <div class="proj-top">
-                    <span class="proj-badge">Sistema De Gestión</span>
-                    <span class="proj-year">2026</span>
-                </div>
-                <h3 class="proj-title">Aloisio</h3>
-                <p class="proj-desc">
-                    Sistema De gestion completo para empresa dem ventas,
-                    panel administrativo y sistema de presupuestos
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(168,85,247,0.8);">
-                        → Experiencia moderna y responsive enfocada en negocios.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">React</span>
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">CSS</span>
-                    <span class="stack-tag">Responsive</span>
-                    <span class="stack-tag">Vercel</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://aloisio.vercel.app/" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Ver sitio
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero un sistema para mi negocio
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </div>
+            </article>
 
             <!-- EQUIPO MATERO -->
-            <div class="proj-card" data-cat="web">
-                <div class="proj-top">
-                    <span class="proj-badge">Ecommerce</span>
-                    <span class="proj-year">2024</span>
-                </div>
-                <h3 class="proj-title">Equipo Matero</h3>
-                <p class="proj-desc">
-                    Tienda online de una marca de mates.
-                    Carrito de compras, catálogo de productos y gestión con Firebase.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→
-                        Diseño responsive optimizado para conversión en mobile.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">HTML</span>
-                    <span class="stack-tag">CSS</span>
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">Firebase</span>
-                    <span class="stack-tag">Vercel</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://github.com/Pecas622/equipomatero.git" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://equipomatero.vercel.app/" target="_blank" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Ver sitio
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero mi tienda online
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <article class="proj-card">
+                <a href="https://equipomatero.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/matero.webp" alt="Tienda online de Equipo Matero" loading="lazy" width="1152" height="551">
                 </a>
-            </div>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Tienda online</span>
+                        <span class="proj-year">2024</span>
+                    </div>
+                    <h3 class="proj-title">Equipo Matero</h3>
+                    <p class="proj-desc">
+                        Tienda de mates y accesorios artesanales: catálogo por categorías,
+                        productos destacados y carrito de compras.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">JavaScript</span><span class="stack-tag">Firebase</span></div>
+                    <div class="proj-footer">
+                        <a href="https://equipomatero.vercel.app/" target="_blank" rel="noopener" class="proj-link">Ver en vivo →</a>
+                        <a href="https://github.com/Pecas622/equipomatero" target="_blank" rel="noopener" class="proj-link dim">GitHub</a>
+                    </div>
+                </div>
+            </article>
 
-            <div class="proj-card" data-cat="web">
-                <div class="proj-top">
-                    <span class="proj-badge">Sitio Web</span>
-                    <span class="proj-year">2026</span>
-                </div>
-                <h3 class="proj-title">Rispoli</h3>
-                <p class="proj-desc">
-                    Proyecto web moderno con enfoque en presentación de marca y experiencia visual.
-                    <strong style="display:block; margin-top:6px; font-size:13px; color:rgba(0,212,255,0.7);">→
-                        Diseño limpio, responsive y listo para mostrar el negocio online.</strong>
-                </p>
-                <div class="proj-stack">
-                    <span class="stack-tag">React</span>
-                    <span class="stack-tag">JavaScript</span>
-                    <span class="stack-tag">CSS</span>
-                    <span class="stack-tag">Vercel</span>
-                </div>
-                <div class="proj-footer">
-                    <a href="https://rispoli.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                        Ver sitio
-                    </a>
-                </div>
-                <a href="#contacto" class="proj-cta">
-                    Quiero un proyecto así
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <!-- RISPOLI -->
+            <article class="proj-card">
+                <a href="https://rispoli.vercel.app/" target="_blank" rel="noopener" class="proj-shot">
+                    <img src="./img/rispoli.webp" alt="Sitio de la clínica Westside Pain & Physiatry" loading="lazy" width="1152" height="551">
                 </a>
-            </div>
+                <div class="proj-body">
+                    <div class="proj-top">
+                        <span class="proj-badge">Salud · Sitio web</span>
+                        <span class="proj-year">2026</span>
+                    </div>
+                    <h3 class="proj-title">Westside Pain &amp; Physiatry</h3>
+                    <p class="proj-desc">
+                        Sitio en español para una clínica de medicina del dolor: servicios, equipo médico,
+                        sedes, blog y reserva de turnos.
+                    </p>
+                    <div class="proj-stack"><span class="stack-tag">React</span></div>
+                    <div class="proj-footer">
+                        <a href="https://rispoli.vercel.app/" target="_blank" rel="noopener" class="proj-link">Ver en vivo →</a>
+                    </div>
+                </div>
+            </article>
 
         </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills">
+    <!-- PROCESO -->
+    <section id="proceso">
         <div class="sec-header">
-            <p class="sec-tag">02 — Tecnologías</p>
-            <h2 class="sec-title">Skills <span>& stack</span></h2>
+            <p class="sec-tag">02 — Proceso</p>
+            <h2 class="sec-title">Cómo <span>trabajo</span></h2>
         </div>
-        <div class="skills-layout">
-            <div class="skills-left">
-                <p>Desarrollo soluciones modernas usando herramientas actuales enfocadas en rendimiento, diseño y escalabilidad.</p>
+        <div class="steps">
+            <div class="step">
+                <span class="step-num">1</span>
+                <h3>Charlamos</h3>
+                <p>Me contás cómo trabajás hoy y qué te hace perder tiempo o plata. Te paso un presupuesto cerrado.</p>
             </div>
-            <div class="skills-right">
-                <div class="skill-row">
-                    <div class="skill-icon">🌐</div>
-                    <div class="skill-info"><div class="skill-name">HTML</div><div class="skill-track"><div class="skill-fill" style="width:95%"></div></div></div>
-                    <span class="skill-pct">95%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🎨</div>
-                    <div class="skill-info"><div class="skill-name">CSS</div><div class="skill-track"><div class="skill-fill" style="width:95%"></div></div></div>
-                    <span class="skill-pct">95%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">⚡</div>
-                    <div class="skill-info"><div class="skill-name">JavaScript</div><div class="skill-track"><div class="skill-fill" style="width:88%"></div></div></div>
-                    <span class="skill-pct">88%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🐍</div>
-                    <div class="skill-info"><div class="skill-name">Python</div><div class="skill-track"><div class="skill-fill" style="width:85%"></div></div></div>
-                    <span class="skill-pct">85%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🚀</div>
-                    <div class="skill-info"><div class="skill-name">Vercel</div><div class="skill-track"><div class="skill-fill" style="width:84%"></div></div></div>
-                    <span class="skill-pct">84%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🔥</div>
-                    <div class="skill-info"><div class="skill-name">Firebase</div><div class="skill-track"><div class="skill-fill" style="width:82%"></div></div></div>
-                    <span class="skill-pct">82%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">⚛️</div>
-                    <div class="skill-info"><div class="skill-name">React</div><div class="skill-track"><div class="skill-fill" style="width:80%"></div></div></div>
-                    <span class="skill-pct">80%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🟢</div>
-                    <div class="skill-info"><div class="skill-name">Node JS</div><div class="skill-track"><div class="skill-fill" style="width:80%"></div></div></div>
-                    <span class="skill-pct">80%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">🗄️</div>
-                    <div class="skill-info"><div class="skill-name">MongoDB</div><div class="skill-track"><div class="skill-fill" style="width:78%"></div></div></div>
-                    <span class="skill-pct">78%</span>
-                </div>
-                <div class="skill-row">
-                    <div class="skill-icon">💨</div>
-                    <div class="skill-info"><div class="skill-name">Tailwind CSS</div><div class="skill-track"><div class="skill-fill" style="width:65%"></div></div></div>
-                    <span class="skill-pct">65%</span>
-                </div>
+            <div class="step">
+                <span class="step-num">2</span>
+                <h3>Construyo y te muestro</h3>
+                <p>Ves avances reales online durante el desarrollo, no un archivo al final. Ajustamos sobre la marcha.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">3</span>
+                <h3>Lo ponemos a andar</h3>
+                <p>Lo publico, te enseño a usarlo y quedo disponible para cambios y soporte.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack">
+        <div class="sec-header">
+            <p class="sec-tag">03 — Herramientas</p>
+            <h2 class="sec-title">Con qué <span>trabajo</span></h2>
+        </div>
+        <div class="stack-groups">
+            <div class="stack-group">
+                <h3>Frontend</h3>
+                <div class="proj-stack"><span class="stack-tag">React</span><span class="stack-tag">JavaScript</span><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span><span class="stack-tag">Tailwind</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Backend y datos</h3>
+                <div class="proj-stack"><span class="stack-tag">Node.js</span><span class="stack-tag">Firebase</span><span class="stack-tag">MongoDB</span><span class="stack-tag">Python</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Publicación</h3>
+                <div class="proj-stack"><span class="stack-tag">Vercel</span><span class="stack-tag">GitHub</span><span class="stack-tag">PWA</span></div>
             </div>
         </div>
     </section>
@@ -561,78 +347,67 @@
     <!-- CONTACTO -->
     <section id="contacto">
         <div class="sec-header">
-            <p class="sec-tag">03 — Contacto</p>
-            <h2 class="sec-title">Construyamos <span>tu proyecto</span></h2>
-            <p class="contact-subtitle">
-                Trabajo con empresas, comercios, clubes y emprendedores de Mendoza.
-                Contame tu idea y te respondo en menos de 24 horas.
-            </p>
+            <p class="sec-tag">04 — Contacto</p>
+            <h2 class="sec-title">Contame <span>tu proyecto</span></h2>
+            <p class="contact-subtitle">Te respondo en menos de 24 horas.</p>
         </div>
 
         <div class="pricing-strip">
-            <p>Precios orientativos</p>
+            <p>Precios orientativos (USD)</p>
             <div class="pricing-items">
-                <div class="pricing-item"><div class="pi-label">Landing page</div><div class="pi-val">desde $150 USD</div></div>
-                <div class="pricing-item"><div class="pi-label">Sitio web</div><div class="pi-val">desde $300 USD</div></div>
-                <div class="pricing-item"><div class="pi-label">Sistema a medida</div><div class="pi-val">desde $500 USD</div></div>
-                <div class="pricing-item"><div class="pi-label">Ecommerce</div><div class="pi-val">desde $400 USD</div></div>
+                <div class="pricing-item"><div class="pi-label">Landing page</div><div class="pi-val">desde $150</div></div>
+                <div class="pricing-item"><div class="pi-label">Sitio web</div><div class="pi-val">desde $300</div></div>
+                <div class="pricing-item"><div class="pi-label">Tienda online</div><div class="pi-val">desde $400</div></div>
+                <div class="pricing-item"><div class="pi-label">Sistema a medida</div><div class="pi-val">desde $500</div></div>
             </div>
         </div>
 
         <div class="contact-layout">
             <div class="contact-info">
-                <div class="contact-card-main">
-                    <div class="contact-status"><span class="status-dot"></span>Disponible para nuevos proyectos</div>
-                    <h3>¿Tenés una idea?</h3>
-                    <p>Puedo ayudarte a crear desde una landing page moderna hasta sistemas completos de gestión para tu negocio. Trabajo rápido, con comunicación directa y sin intermediarios.</p>
-                </div>
+                <a href="https://wa.me/542616298065" target="_blank" rel="noopener" class="c-item contact-link-box">
+                    <div><p class="c-label">WhatsApp</p><p class="c-val">261 629-8065</p></div>
+                </a>
                 <a href="mailto:santiagozorrilla5@gmail.com" class="c-item contact-link-box">
-                    <div><p class="c-label">✉ Email</p><p class="c-val">santiagozorrilla5@gmail.com</p></div>
+                    <div><p class="c-label">Email</p><p class="c-val">santiagozorrilla5@gmail.com</p></div>
                 </a>
-                <a href="https://wa.me/542616298065" target="_blank" class="c-item contact-link-box">
-                    <div><p class="c-label">📱 WhatsApp</p><p class="c-val">2616298065</p></div>
+                <a href="https://www.instagram.com/novaflowstudio_/" target="_blank" rel="noopener" class="c-item contact-link-box">
+                    <div><p class="c-label">Instagram</p><p class="c-val">@novaflowstudio_</p></div>
                 </a>
-                <a href="https://instagram.com/novaflowstudio_" target="_blank" class="c-item contact-link-box">
-                    <div><p class="c-label">📸 Instagram</p><p class="c-val">@novaflowstudio_</p></div>
+                <a href="https://github.com/Pecas622" target="_blank" rel="noopener" class="c-item contact-link-box">
+                    <div><p class="c-label">GitHub</p><p class="c-val">Pecas622</p></div>
                 </a>
             </div>
 
             <div class="contact-form-box">
-                <p class="card-label">Solicitar presupuesto</p>
-                <form class="form-grid" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <p class="card-label">Pedir presupuesto</p>
+                <form class="form-grid" id="contact-form">
                     <div class="form-group">
-                        <label class="form-label">Nombre completo</label>
-                        <input type="text" name="nombre" class="form-input" placeholder="Ej: Juan García" required>
+                        <label class="form-label" for="f-nombre">Nombre</label>
+                        <input id="f-nombre" type="text" name="nombre" class="form-input" placeholder="Ej: Juan García" required>
                     </div>
                     <div class="form-group">
-                        <label class="form-label">Email</label>
-                        <input type="email" name="email" class="form-input" placeholder="tu@email.com" required>
+                        <label class="form-label" for="f-negocio">Negocio (opcional)</label>
+                        <input id="f-negocio" type="text" name="negocio" class="form-input" placeholder="Ej: Parrilla Don Juan">
                     </div>
-                    <div class="form-group">
-                        <label class="form-label">WhatsApp (opcional)</label>
-                        <input type="tel" name="whatsapp" class="form-input" placeholder="261 000-0000">
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label">Tipo de proyecto</label>
-                        <select name="tipo_proyecto" class="form-select">
+                    <div class="form-group full">
+                        <label class="form-label" for="f-tipo">Qué necesitás</label>
+                        <select id="f-tipo" name="tipo" class="form-select">
+                            <option>Sistema de gestión</option>
                             <option>Sitio web</option>
-                            <option>Sistema web</option>
-                            <option>Ecommerce</option>
+                            <option>Tienda online</option>
                             <option>Landing page</option>
                             <option>Otro</option>
                         </select>
                     </div>
                     <div class="form-group full">
-                        <label class="form-label">Contame sobre tu proyecto</label>
-                        <textarea name="mensaje" class="form-textarea" placeholder="¿Qué necesitás? ¿Para cuándo lo necesitás? ¿Tenés algún ejemplo que te guste?"></textarea>
+                        <label class="form-label" for="f-msg">Contame un poco más</label>
+                        <textarea id="f-msg" name="mensaje" class="form-textarea" placeholder="¿Qué querés resolver? ¿Para cuándo lo necesitás?"></textarea>
                     </div>
                     <div class="form-group full">
-                        <button type="submit" class="form-submit">Enviar consulta</button>
+                        <button type="submit" class="form-submit">Enviar por WhatsApp</button>
+                        <p class="form-note">Se abre WhatsApp con tu mensaje listo para enviar.</p>
                     </div>
                 </form>
-                <div class="form-success" id="form-success">
-                    ✅ ¡Consulta enviada! Te respondo en menos de 24 horas.
-                </div>
             </div>
         </div>
     </section>
@@ -641,23 +416,25 @@
     <footer>
         <div class="footer-left">
             <div class="footer-logo-icon">SZ</div>
-            <span class="footer-name">SANTIAGO ZORRILLA</span>
+            <span class="footer-name">Santiago Zorrilla</span>
         </div>
-        <p class="footer-copy">© 2025 — Mendoza, Argentina</p>
+        <p class="footer-copy">© <span id="year">2026</span> · Mendoza, Argentina</p>
     </footer>
 
     <script>
         // PARTICLES
         const canvas = document.getElementById('bg-canvas');
         const ctx = canvas.getContext('2d');
-        let W, H, pts = [];
+        let W, H;
+        const pts = [];
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
         function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
         resize();
         window.addEventListener('resize', resize);
 
-        for (let i = 0; i < 60; i++) {
-            pts.push({ x: Math.random() * window.innerWidth, y: Math.random() * window.innerHeight, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.5 + .5, a: Math.random() });
+        for (let i = 0; i < 50; i++) {
+            pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3, r: Math.random() * 1.5 + .5, a: Math.random() });
         }
 
         function draw() {
@@ -667,39 +444,33 @@
                 if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
                 if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
                 ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(0,212,255,${p.a * .35})`; ctx.fill();
+                ctx.fillStyle = `rgba(168,85,247,${p.a * .35})`; ctx.fill();
             });
-            requestAnimationFrame(draw);
+            if (!reduce) requestAnimationFrame(draw);
         }
         draw();
 
-        // FILTERS
-        document.querySelectorAll('.f-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const f = btn.dataset.filter;
-                document.querySelectorAll('.proj-card').forEach(card => {
-                    card.style.display = (f === 'todos' || (card.dataset.cat && card.dataset.cat.includes(f))) ? '' : 'none';
-                });
+        // GLOW QUE SIGUE AL MOUSE
+        document.querySelectorAll('.proj-card, .feat-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const r = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+                card.style.setProperty('--my', `${e.clientY - r.top}px`);
             });
         });
 
-        // FORMULARIO
-        const form = document.getElementById('contact-form');
-        const successMsg = document.getElementById('form-success');
-        form.addEventListener('submit', async function(e) {
+        // FORMULARIO -> WHATSAPP
+        document.getElementById('contact-form').addEventListener('submit', e => {
             e.preventDefault();
-            const btn = form.querySelector('.form-submit');
-            btn.textContent = 'Enviando...';
-            btn.disabled = true;
-            try {
-                const response = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
-                if (response.ok) { form.style.display = 'none'; successMsg.style.display = 'block'; }
-                else { btn.textContent = 'Error al enviar. Intentá de nuevo.'; btn.disabled = false; }
-            } catch(err) { btn.textContent = 'Error de conexión. Intentá de nuevo.'; btn.disabled = false; }
+            const f = new FormData(e.target);
+            const negocio = f.get('negocio') ? ` de ${f.get('negocio')}` : '';
+            const texto = `Hola Santiago, soy ${f.get('nombre')}${negocio}. Necesito: ${f.get('tipo')}.\n\n${f.get('mensaje') || ''}`.trim();
+            window.open(`https://wa.me/542616298065?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
         });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 
 </body>
+
 </html>
