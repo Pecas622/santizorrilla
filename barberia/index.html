@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navaja Barbería · Turnos online</title>
+    <meta name="description" content="Reservá tu turno en Navaja Barbería en segundos: elegí servicio, barbero y horario. Demo de sistema de turnos por Santiago Zorrilla.">
+    <meta name="theme-color" content="#14110f">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314110f'/><path d='M18 46 46 18' stroke='%23c8a15a' stroke-width='6' stroke-linecap='round'/><circle cx='20' cy='20' r='6' fill='none' stroke='%23f3ead8' stroke-width='4'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-bar">Demo · Los turnos se guardan solo en este navegador · Hecho por <a href="https://santizorrilla.vercel.app" target="_blank" rel="noopener">Santiago Zorrilla</a></div>
+
+<header class="top">
+    <a href="#" class="brand" data-go="home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 46 46 18" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="20" cy="20" r="6" fill="none" stroke="#f3ead8" stroke-width="4"/></svg>
+        Navaja
+    </a>
+    <nav class="top-nav">
+        <a href="#" data-go="home">Reservar</a>
+        <a href="#" data-go="mis-turnos">Mis turnos</a>
+        <a href="#" data-go="panel" class="pill">Panel del dueño</a>
+    </nav>
+</header>
+
+<!-- ================= CLIENTE ================= -->
+<main id="view-home" class="view">
+    <section class="hero">
+        <p class="eyebrow">Barbería · Centro de Mendoza</p>
+        <h1>Cortate<br><em>sin esperar.</em></h1>
+        <p class="lead">Elegí servicio, barbero y horario. Te confirmamos al instante y te recordamos el turno por WhatsApp.</p>
+        <a href="#reservar" class="btn btn-gold">Reservar turno</a>
+        <ul class="hero-facts">
+            <li><strong>Lun a Sáb</strong><span>10 a 20 h</span></li>
+            <li><strong>3</strong><span>barberos</span></li>
+            <li><strong>30 seg</strong><span>para reservar</span></li>
+        </ul>
+    </section>
+
+    <section id="reservar" class="booking">
+        <ol class="stepper" id="stepper">
+            <li class="active">Servicio</li>
+            <li>Barbero</li>
+            <li>Día y hora</li>
+            <li>Tus datos</li>
+        </ol>
+
+        <div class="step" data-step="1">
+            <h2>¿Qué te hacés?</h2>
+            <div class="grid-services" id="services"></div>
+        </div>
+
+        <div class="step" data-step="2" hidden>
+            <h2>¿Con quién?</h2>
+            <div class="grid-barbers" id="barbers"></div>
+            <button class="btn-back" data-back>← Cambiar servicio</button>
+        </div>
+
+        <div class="step" data-step="3" hidden>
+            <h2>¿Cuándo?</h2>
+            <div class="days" id="days"></div>
+            <div class="slots" id="slots"></div>
+            <button class="btn-back" data-back>← Cambiar barbero</button>
+        </div>
+
+        <div class="step" data-step="4" hidden>
+            <h2>Último paso</h2>
+            <div class="summary" id="summary"></div>
+            <form id="form-datos" class="form">
+                <label>Nombre y apellido
+                    <input name="nombre" required autocomplete="name" placeholder="Ej: Martín López">
+                </label>
+                <label>WhatsApp
+                    <input name="tel" required inputmode="tel" autocomplete="tel" placeholder="261 555-1234" minlength="8">
+                </label>
+                <button class="btn btn-gold" type="submit">Confirmar turno</button>
+            </form>
+            <button class="btn-back" data-back>← Cambiar horario</button>
+        </div>
+
+        <div class="step done" data-step="5" hidden>
+            <div class="check">✓</div>
+            <h2>¡Turno confirmado!</h2>
+            <div class="summary" id="confirm-summary"></div>
+            <p class="code">Código de turno: <strong id="confirm-code"></strong></p>
+            <div class="wa-preview">
+                <p class="wa-label">Así te llega el recordatorio el día anterior:</p>
+                <div class="wa-bubble" id="wa-preview"></div>
+            </div>
+            <div class="done-actions">
+                <button class="btn btn-gold" id="btn-ics">Agregar al calendario</button>
+                <button class="btn btn-line" id="btn-new">Reservar otro</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div>
+            <h3>Precios</h3>
+            <ul class="price-list" id="price-list"></ul>
+        </div>
+        <div>
+            <h3>Cómo funciona</h3>
+            <p>Reservás acá, te llega la confirmación y un recordatorio por WhatsApp el día anterior. Si no podés ir, cancelás desde <a href="#" data-go="mis-turnos">Mis turnos</a> y el horario se libera para otro cliente.</p>
+        </div>
+    </section>
+</main>
+
+<main id="view-mis-turnos" class="view" hidden>
+    <section class="narrow">
+        <h1 class="h-page">Mis turnos</h1>
+        <p class="muted">Ingresá el WhatsApp con el que reservaste.</p>
+        <form id="form-buscar" class="form inline">
+            <input name="tel" required inputmode="tel" placeholder="261 555-1234">
+            <button class="btn btn-gold">Buscar</button>
+        </form>
+        <div id="mis-turnos-list"></div>
+    </section>
+</main>
+
+<!-- ================= PANEL ================= -->
+<main id="view-panel" class="view panel" hidden>
+    <div class="panel-head">
+        <div>
+            <p class="eyebrow">Panel del dueño</p>
+            <h1 class="h-page" id="panel-date"></h1>
+        </div>
+        <div class="panel-tools">
+            <button class="btn btn-line sm" id="prev-day">←</button>
+            <button class="btn btn-line sm" id="today">Hoy</button>
+            <button class="btn btn-line sm" id="next-day">→</button>
+            <button class="btn btn-gold sm" id="btn-reminders">Recordatorios de mañana</button>
+        </div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="agenda" id="agenda"></div>
+
+    <p class="muted small">Tocá un horario libre para bloquearlo (almuerzo, trámite). Tocá un turno para marcar si vino.</p>
+</main>
+
+<!-- MODAL -->
+<dialog id="modal"><div id="modal-body"></div></dialog>
+
+<footer class="foot">
+    <span>Navaja Barbería · Mendoza</span>
+    <span>Sistema de turnos por <a href="https://santizorrilla.vercel.app" target="_blank" rel="noopener">Santiago Zorrilla</a></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de estudio: Enlata2 — Santiago Zorrilla</title>
+    <meta name="description" content="Cómo diseñé Enlata2, un sistema para locales que venden iPhone: caja ciega, canjes con reglas y stock por IMEI.">
+    <!-- Sacar esta línea cuando estén completos los datos -->
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../portfolio.css">
+    <style>
+        .case{max-width:860px;margin:0 auto;padding:140px 24px 80px}
+        .case-back{color:var(--muted);text-decoration:none;font-size:14px}
+        .case-back:hover{color:var(--text)}
+        .case h1{font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:22px 0 18px}
+        .case h1 span{color:var(--purple2)}
+        .case-lead{font-size:20px;color:var(--muted);line-height:1.6;max-width:680px}
+        .case-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px 0}
+        .case-meta div{border:1px solid var(--border);border-radius:16px;padding:16px;background:rgba(255,255,255,.02)}
+        .case-meta span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+        .case-shot{border-radius:22px;overflow:hidden;border:1px solid var(--border);margin:10px 0 60px;box-shadow:0 0 60px rgba(123,44,255,.15)}
+        .case-shot img{width:100%;display:block}
+        .case h2{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:54px 0 16px}
+        .case h2 small{display:block;font-size:13px;color:var(--purple3);font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+        .case p{color:#cfcfdc;line-height:1.8;font-size:17px;margin-bottom:14px}
+        .problems{display:grid;gap:14px;margin-top:22px}
+        .problem{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--border);border-radius:18px;overflow:hidden}
+        .problem div{padding:20px 22px}
+        .problem div:first-child{background:rgba(255,80,80,.05);border-right:1px solid var(--border)}
+        .problem span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px}
+        .problem div:first-child span{color:#ff8a8a}
+        .problem div:last-child span{color:#b6f36a}
+        .problem b{display:block;font-size:17px;margin-bottom:4px}
+        .problem p{font-size:15px;margin:0;color:var(--muted)}
+        .results{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+        .result{border:1px solid var(--border);border-radius:18px;padding:22px;background:rgba(255,255,255,.02)}
+        .result b{display:block;font-size:34px;font-weight:800;color:var(--purple3);margin-bottom:6px}
+        .result span{color:var(--muted);font-size:14px}
+        .quote{border-left:3px solid var(--purple2);padding:6px 0 6px 22px;margin:30px 0;font-size:20px;line-height:1.6}
+        .quote cite{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:10px}
+        mark.todo{background:rgba(250,204,21,.18);color:#fde68a;border:1px dashed rgba(250,204,21,.6);border-radius:6px;padding:1px 6px;font-size:.9em}
+        .case-cta{margin-top:70px;padding:36px;border-radius:24px;border:1px solid rgba(168,85,247,.35);background:rgba(123,44,255,.08);text-align:center}
+        .case-cta h3{font-size:28px;margin-bottom:10px}
+        .case-cta p{margin-bottom:22px}
+        @media(max-width:700px){.case-meta,.results{grid-template-columns:1fr 1fr}.problem{grid-template-columns:1fr}.problem div:first-child{border-right:0;border-bottom:1px solid var(--border)}}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="../" class="logo"><div class="logo-icon">SZ</div>Santiago Zorrilla</a>
+        <a href="../#contacto" class="nav-badge"><div class="pulse"></div>Disponible</a>
+    </nav>
+
+    <article class="case">
+        <a href="../#proyectos" class="case-back">← Volver a proyectos</a>
+        <h1>Enlata2: el local de iPhone <span>bajo control.</span></h1>
+        <p class="case-lead">Cómo diseñé un sistema para que el dueño de un local que vende iPhone sepa cuánta plata hay, qué equipos tiene y cuánto gana en cada canje, sin estar en el mostrador.</p>
+
+        <div class="case-meta">
+            <div><span>Tipo</span>Producto propio</div>
+            <div><span>Rubro</span>Venta de iPhone</div>
+            <div><span>Año</span>2026</div>
+            <div><span>Stack</span><mark class="todo">[completar]</mark></div>
+        </div>
+
+        <a class="case-shot" href="https://enlata2.vercel.app/" target="_blank" rel="noopener"><img src="../img/enlata2.webp" alt="Pantalla de inicio de Enlata2"></a>
+
+        <h2><small>El contexto</small>Un negocio en dos monedas, con stock que vale miles de dólares</h2>
+        <p>Un local de iPhone en Mendoza cobra en dólares y en pesos, toma usados como parte de pago y tiene equipos que valen cientos de dólares cada uno. Casi siempre lo maneja con una planilla, un cuaderno y la confianza en los vendedores.</p>
+        <p>Antes de escribir código hablé con <mark class="todo">[completar: cuántos locales / quiénes]</mark> para entender dónde se pierde la plata. Aparecieron siempre los mismos tres problemas.</p>
+
+        <h2><small>El problema y la solución</small>Tres agujeros, tres herramientas</h2>
+        <div class="problems">
+            <div class="problem">
+                <div><span>Antes</span><b>La caja no cierra</b><p>Faltan dólares al final del día y nadie sabe en qué turno pasó.</p></div>
+                <div><span>Con Enlata2</span><b>Caja ciega por turno</b><p>El cajero cuenta sin ver el monto esperado. Si no coincide, la diferencia aparece sola y el sistema pide el motivo.</p></div>
+            </div>
+            <div class="problem">
+                <div><span>Antes</span><b>El canje se tasa a ojo</b><p>Cada vendedor ofrece distinto por el usado y el margen se va.</p></div>
+                <div><span>Con Enlata2</span><b>Canje con reglas del dueño</b><p>El sistema tasa según la tabla del dueño, rechaza equipos con iCloud o IMEI bloqueado y no deja pasar el tope.</p></div>
+            </div>
+            <div class="problem">
+                <div><span>Antes</span><b>El stock vive en una planilla</b><p>No se sabe qué equipo está parado hace semanas ni cuánto costó.</p></div>
+                <div><span>Con Enlata2</span><b>Stock por IMEI</b><p>Cada equipo con su historial, en dólares y en pesos, y alertas de los que no se mueven. Todo visible desde el celular.</p></div>
+            </div>
+        </div>
+
+        <h2><small>Decisiones de diseño</small>Pensado para el mostrador, no para la oficina</h2>
+        <p>La pantalla principal está hecha para usarse de pie y con apuro: botones grandes, la menor cantidad de campos posible y todo accesible desde el celular. El dueño, en cambio, necesita ver resúmenes: por eso el panel muestra diferencias de caja y márgenes, no tablas largas.</p>
+        <p><mark class="todo">[completar: una decisión técnica que te enorgullezca. Ej: cómo resolviste el doble tipo de cambio, o la validación del IMEI]</mark></p>
+
+        <h2><small>Resultados</small>Lo que cambió</h2>
+        <div class="results">
+            <div class="result"><b><mark class="todo">[x]</mark></b><span>locales usándolo</span></div>
+            <div class="result"><b><mark class="todo">[x min]</mark></b><span>para cerrar la caja, antes <mark class="todo">[x min]</mark></span></div>
+            <div class="result"><b><mark class="todo">[US$ x]</mark></b><span>de diferencia de caja por mes, antes <mark class="todo">[US$ x]</mark></span></div>
+        </div>
+
+        <blockquote class="quote">
+            <mark class="todo">[completar: una frase real de un dueño de local que lo use]</mark>
+            <cite>— <mark class="todo">[Nombre, local]</mark></cite>
+        </blockquote>
+
+        <div class="case-cta">
+            <h3>¿Tu negocio tiene un agujero parecido?</h3>
+            <p>Contame cómo trabajás hoy y vemos qué se puede automatizar.</p>
+            <a href="../#contacto" class="btn btn-primary">Hablemos</a>
+            <a href="https://enlata2.vercel.app/" target="_blank" rel="noopener" class="btn btn-ghost">Ver Enlata2</a>
+        </div>
+    </article>
+
+    <footer>
+        <div class="footer-left"><div class="footer-logo-icon">SZ</div><span class="footer-name">Santiago Zorrilla</span></div>
+        <p class="footer-copy">Mendoza, Argentina</p>
+    </footer>
+</body>
+</html>

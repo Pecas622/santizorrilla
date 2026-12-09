@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molienda · Café de especialidad en Mendoza</title>
+    <meta name="description" content="Café de especialidad tostado en Mendoza. Demo de tienda online con checkout y panel de pedidos, por Santiago Zorrilla.">
+    <meta name="theme-color" content="#f4efe6">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23233d2f'/><ellipse cx='32' cy='32' rx='13' ry='18' fill='%23f4efe6' transform='rotate(30 32 32)'/><path d='M26 20c8 6 4 18 12 24' stroke='%23233d2f' stroke-width='3' fill='none'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-bar">Tienda demo · El pago es una simulación, no se cobra nada · Hecha por <a href="https://santizorrilla.vercel.app" target="_blank" rel="noopener">Santiago Zorrilla</a></div>
+
+<header class="top">
+    <a href="#" class="brand" data-go="shop">Molienda<span>.</span></a>
+    <nav class="top-nav">
+        <a href="#" data-go="shop">Tienda</a>
+        <a href="#" data-go="panel">Panel de pedidos</a>
+        <button class="cart-btn" id="open-cart" aria-label="Abrir carrito">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+            <span id="cart-count">0</span>
+        </button>
+    </nav>
+</header>
+
+<!-- ============ TIENDA ============ -->
+<main id="view-shop" class="view">
+    <section class="hero">
+        <div>
+            <p class="eyebrow">Tostado en Mendoza · cada jueves</p>
+            <h1>Café que sabe<br><em>a donde viene.</em></h1>
+            <p class="lead">Granos de especialidad tostados en pequeños lotes. Te lo mandamos en grano o molido para tu cafetera.</p>
+            <div class="hero-badges">
+                <span>Envío gratis en Gran Mendoza desde $60.000</span>
+                <span>Pagás con Mercado Pago</span>
+            </div>
+        </div>
+        <div class="hero-art" aria-hidden="true" id="hero-art"></div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+        <div class="cat-head">
+            <h2>Tienda</h2>
+            <div class="filters" id="filters"></div>
+        </div>
+        <div class="grid" id="grid"></div>
+    </section>
+</main>
+
+<!-- ============ CHECKOUT ============ -->
+<main id="view-checkout" class="view" hidden>
+    <section class="checkout">
+        <div>
+            <button class="link-back" data-go="shop">← Seguir comprando</button>
+            <h1 class="h-page">Finalizar compra</h1>
+            <form id="form-checkout" class="form">
+                <fieldset>
+                    <legend>Tus datos</legend>
+                    <label>Nombre y apellido<input name="nombre" required autocomplete="name"></label>
+                    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+                    <label>WhatsApp<input name="tel" required inputmode="tel" autocomplete="tel" minlength="8"></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Entrega</legend>
+                    <div class="ship-opts" id="ship-opts"></div>
+                    <label id="addr-wrap">Dirección<input name="direccion" autocomplete="street-address" placeholder="Calle, número, departamento"></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Pago</legend>
+                    <div class="pay-box">
+                        <div class="pay-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+                        <div><b>Mercado Pago</b><span>Tarjeta de débito, crédito en cuotas o dinero en cuenta.</span></div>
+                    </div>
+                </fieldset>
+                <button class="btn btn-dark big" type="submit" id="pay-btn">Pagar</button>
+            </form>
+        </div>
+        <aside class="order-box" id="order-box"></aside>
+    </section>
+</main>
+
+<!-- ============ CONFIRMACIÓN ============ -->
+<main id="view-ok" class="view" hidden>
+    <section class="ok">
+        <div class="ok-icon">✓</div>
+        <p class="eyebrow">Pago aprobado</p>
+        <h1 class="h-page">¡Gracias, <span id="ok-name"></span>!</h1>
+        <p class="lead">Tu pedido <b id="ok-id"></b> está confirmado. Te avisamos por WhatsApp cuando salga.</p>
+        <ol class="track" id="ok-track"></ol>
+        <div class="ok-summary" id="ok-summary"></div>
+        <button class="btn btn-dark" data-go="shop">Volver a la tienda</button>
+    </section>
+</main>
+
+<!-- ============ PANEL ============ -->
+<main id="view-panel" class="view panel" hidden>
+    <div class="panel-head">
+        <div>
+            <p class="eyebrow">Panel de la tienda</p>
+            <h1 class="h-page">Pedidos y stock</h1>
+        </div>
+        <button class="btn btn-line sm" id="reset-demo">Reiniciar demo</button>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="panel-grid">
+        <section class="card">
+            <div class="card-head"><h2>Pedidos</h2><div class="tabs" id="order-tabs"></div></div>
+            <div id="orders"></div>
+        </section>
+        <section class="card">
+            <div class="card-head"><h2>Stock</h2></div>
+            <div id="stock"></div>
+        </section>
+    </div>
+</main>
+
+<!-- CARRITO -->
+<aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-in">
+        <div class="drawer-head"><h2>Tu carrito</h2><button class="x" id="close-cart" aria-label="Cerrar">×</button></div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="drawer-foot" id="cart-foot"></div>
+    </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<dialog id="modal"><div id="modal-body"></div></dialog>
+
+<footer class="foot">
+    <span>Molienda · Café de especialidad · Mendoza</span>
+    <span>Tienda online por <a href="https://santizorrilla.vercel.app" target="_blank" rel="noopener">Santiago Zorrilla</a></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
