@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceibo · Armá tu mate en 3D</title>
+    <meta name="description" content="Configurador 3D de mates: elegí forma, virola, cuero, bombilla y grabado, y miralo en 3D antes de comprar. Demo por Santiago Zorrilla.">
+    <meta name="theme-color" content="#f3e7d5">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%232a1a10'/><path d='M20 26c0-4 24-4 24 0 2 16-4 26-12 26s-14-10-12-26Z' fill='%23c98a4b'/><path d='M36 26 46 10' stroke='%23e6e6e6' stroke-width='4' stroke-linecap='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-bar">Demo de configurador 3D · Hecho por <a href="https://santizorrilla.vercel.app" target="_blank" rel="noopener">Santiago Zorrilla</a></div>
+
+<div class="app">
+    <div class="stage" id="stage">
+        <header class="brand">
+            <span class="logo">Ceibo</span>
+            <span class="tag">Mates a medida · Mendoza</span>
+        </header>
+
+        <canvas id="scene" aria-label="Vista 3D del mate"></canvas>
+
+        <p class="hint" id="hint">Arrastrá para girarlo<span> · Pellizcá o usá la rueda para acercarte</span></p>
+
+        <div class="views" role="group" aria-label="Vistas">
+            <button data-view="frente" class="on">Frente</button>
+            <button data-view="arriba">Arriba</button>
+            <button data-view="detalle">Detalle</button>
+        </div>
+    </div>
+
+    <aside class="panel">
+        <div class="panel-head">
+            <p class="eyebrow">Configurador</p>
+            <h1>Armá tu mate</h1>
+            <p class="sub">Elegí cada detalle y miralo en 3D antes de pedirlo.</p>
+            <button class="ghost" id="random">✦ Sorprendeme</button>
+        </div>
+
+        <div id="options"></div>
+
+        <div class="checkout">
+            <p class="summary" id="summary"></p>
+            <div class="total"><span>Total</span><b id="price">$0</b></div>
+            <button class="btn" id="buy">Lo quiero</button>
+            <div class="mini">
+                <button id="download">Descargar imagen</button>
+                <button id="share">Compartir diseño</button>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<dialog id="modal">
+    <button class="x" aria-label="Cerrar">×</button>
+    <p class="eyebrow">Tu mate</p>
+    <p id="modal-sum" class="modal-sum"></p>
+    <p class="modal-price" id="modal-price"></p>
+    <p class="note">Esto es una demo: en una tienda real, este botón suma el mate al carrito con todas las opciones elegidas.</p>
+    <a class="btn" id="modal-wa" target="_blank" rel="noopener">Quiero un configurador así para mi tienda</a>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
